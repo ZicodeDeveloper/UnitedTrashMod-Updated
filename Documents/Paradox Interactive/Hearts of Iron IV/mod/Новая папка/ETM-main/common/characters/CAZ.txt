@@ -1,0 +1,15 @@
+characters={
+	CAZ_drevniy={
+		name=CAZ_drevniy
+		portraits={
+			civilian={
+				large="gfx/leaders/CAZ/drevniy.dds"
+			}
+		}
+		country_leader={
+			ideology=primitivism
+			traits={  }
+			expire="1965.1.1.1"
+		}
+	}
+}

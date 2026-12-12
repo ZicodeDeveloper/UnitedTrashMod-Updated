@@ -1,0 +1,23 @@
+capital = 770
+
+#oob = "AAZ_0002"
+
+set_research_slots = 1
+set_convoys = 0
+set_stability = 0.3
+set_war_support = 0.6
+add_political_power = 10
+
+set_politics = {
+	ruling_party = pahanism
+	last_election = "0001.1.1" 
+	election_frequency = 48 
+	elections_allowed = no 
+}
+
+set_popularities = {
+	pahanism = 100
+}
+
+# ETM port: duplicate recruit_character AAZ_drevniy (already in AAZ-AAZ.txt) -- recruit_character = AAZ_drevniy
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

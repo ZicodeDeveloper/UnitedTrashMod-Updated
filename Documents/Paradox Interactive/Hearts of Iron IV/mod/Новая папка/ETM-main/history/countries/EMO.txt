@@ -1,0 +1,50 @@
+﻿capital = 96
+set_research_slots = 2
+set_stability = 0.62
+set_war_support = 0.5
+
+set_technology = {
+	infantry_weapons = 1
+	gwtank = 1
+	basic_light_tank = 1
+}
+set_politics = {
+	ruling_party = pahanism
+	last_election = "1.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	borshewism = 4
+	burjuism = 6
+	pahanism = 90
+}
+
+recruit_character = EMO_Эмарь
+recruit_character = EMO_Верните_мой_2007
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

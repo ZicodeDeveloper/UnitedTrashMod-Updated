@@ -1,0 +1,10 @@
+state={
+	id=1259
+	name="STATE_1259"
+	state_category = wasteland # ETM port: missing in original file
+	manpower=1000 # ETM port: was missing (state had no people)
+	provinces={
+		859 882 953 969 982 1007 1052 1074 1104 1110 1163 
+	}
+
+}

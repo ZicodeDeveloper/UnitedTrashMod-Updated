@@ -1,0 +1,29 @@
+state={
+	id=553
+	name="STATE_553"
+	provinces={
+		9930 9962 9963 10028 10046 10125 9702 9757 9822 9862 10191 
+	}
+
+	state_category = rural
+
+	history={
+		owner = MUS
+		victory_points = { 9930 15 } # Генуя
+		victory_points = { 9702 15 } # Ницца
+		victory_points = { 9757 10 } # Казино "Монако"
+		buildings = {
+			infrastructure = 4
+			arms_factory = 2
+			industrial_complex = 3
+					9757 = {
+				naval_base = 8
+			}
+}
+		add_core_of = MUS
+                add_core_of = PAS
+	}
+
+	manpower=1521464
+	buildings_max_level_factor=1.000
+}

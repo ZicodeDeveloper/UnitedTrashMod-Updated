@@ -1,0 +1,112 @@
+# ETM-main 1.20 port: mod-only sprites extracted from old vanilla-copy .gfx files
+# (countrypoliticsview autonomy/ideology icons, topbar boxes, super-event pictures).
+# The vanilla 1.20 versions of those files now load from the game instead.
+spriteTypes =
+{
+	spriteType = {
+			name = "GFX_autonomy_bid_kommissariat_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_bid_kommissariat.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_bid_protectorate_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_bid_protectorate.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_bid_satellite_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_bid_satellite.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_bor_kommissariat_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_bor_kommissariat.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_bor_protectorate_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_bor_protectorate.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_bor_satellite_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_bor_satellite.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_pah_kommissariat_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_pah_kommissariat.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_pah_protectorate_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_pah_protectorate.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_pah_satellite_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_pah_satellite.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_put_kommissariat_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_put_kommissariat.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_put_protectorate_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_put_protectorate.dds"
+		}
+	spriteType = {
+			name = "GFX_autonomy_put_satellite_icon"
+			textureFile = "gfx/interface/autonomy/autonomy_put_satellite.dds"
+		}
+	spriteType = {
+			name = "GFX_bottoms_polit"
+			textureFile = "gfx//interface//bottoms_polit.dds"
+		}
+	spriteType = {
+			name = "GFX_ideology_bidlo_group"
+			texturefile = "gfx/interface/ideologies/bidlo_group.dds"
+		}
+	spriteType = {
+			name = "GFX_ideology_borshewism_group"
+			texturefile = "gfx/interface/ideologies/borshewism_group.dds"
+		}
+	spriteType = {
+			name = "GFX_ideology_burjuism_group"
+			texturefile = "gfx/interface/ideologies/burjuism_group.dds"
+		}
+	spriteType = {
+	        name = "GFX_ideology_gachism"
+	        texturefile = "gfx/interface/ideologies/gachism.dds"
+	    }
+	spriteType = {
+	        name = "GFX_ideology_gribonism"
+	        texturefile = "gfx/interface/ideologies/gribonism.dds"
+	    }
+	spriteType = {
+	        name = "GFX_ideology_islamism"
+	        texturefile = "gfx/interface/ideologies/islamism.dds"
+	    }
+	spriteType = {
+			name = "GFX_ideology_pahanism_group"
+			texturefile = "gfx/interface/ideologies/pahanism_group.dds"
+		}
+	spriteType = {
+			name = "GFX_ideology_putinism_group"
+			texturefile = "gfx/interface/ideologies/putinism_group.dds"
+		}
+	spriteType = {
+			name = "GFX_nazvania_part"
+			textureFile = "gfx//interface//tiles//nazvania_part.dds"
+		}
+	spriteType = {
+			name = "GFX_generic_box_procents_long"
+			texturefile = "gfx//interface//generic_box_procents_long.dds"
+			
+		}
+	spriteType = {
+			name = "GFX_generic_box_procents_vertical"
+			texturefile = "gfx//interface//generic_box_procents_vertical.dds"
+			
+		}
+	spriteType = {
+			name = "GFX_report_event_hitler_handshake"
+			texturefile = "gfx/event_pictures/report_event_hitler_handshake.dds"
+		}
+	spriteType = {
+			name = "GFX_report_event_hitler_parade"
+			texturefile = "gfx/event_pictures/report_event_hitler_parade.dds"
+		}
+}

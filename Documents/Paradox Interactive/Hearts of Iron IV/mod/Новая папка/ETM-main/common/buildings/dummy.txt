@@ -1,0 +1,17 @@
+buildings = {
+	# ETM port: converted to 1.20 building format (max_level/shares_slots -> level_cap).
+	# The dummy building is still referenced by EAI scripted construction triggers
+	# (free_building_slots = { building = dummy ... }) and the building blocker GUI.
+	dummy = { # allows checking shared slot availability properly for scripted construction AI
+		show_on_map = 0
+		base_cost = 100000
+		base_cost_conversion = 100000
+		military_production = 0
+		icon_frame = 20
+		value = 0
+		level_cap = {
+			shares_slots = yes
+			state_max = 3
+		}
+	}
+}

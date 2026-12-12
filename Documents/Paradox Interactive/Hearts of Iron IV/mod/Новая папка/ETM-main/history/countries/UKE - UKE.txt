@@ -1,0 +1,31 @@
+﻿capital = 491
+
+oob = "UKE_0002"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 5
+
+
+set_politics = {
+	ruling_party = pahanism  
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	pahanism = 69
+	bidlo = 31
+}
+
+recruit_character = UKE_petro_poroshenko
+
+
+
+
+
+
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

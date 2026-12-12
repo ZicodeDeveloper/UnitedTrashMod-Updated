@@ -1,0 +1,29 @@
+state={
+	id=598
+	name="STATE_598"
+	provinces={
+		8367 8411 8447 8497 8512 8541 8555 8625 8259 20909 20900 
+	}
+
+	state_category = rural
+
+	history={
+		owner = PAS
+		victory_points = {
+			 8411 5
+		}		
+		victory_points = {
+			 8447 10
+		}		
+		buildings = {
+			infrastructure = 4
+			arms_factory = 2
+			industrial_complex = 1
+		}
+		add_core_of = PAS
+                add_core_of = MUS
+	}
+
+	manpower=250702
+	buildings_max_level_factor=1.000
+}

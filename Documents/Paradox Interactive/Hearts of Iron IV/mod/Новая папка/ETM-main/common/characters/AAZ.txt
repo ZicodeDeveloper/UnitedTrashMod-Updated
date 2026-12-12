@@ -1,0 +1,15 @@
+characters={
+	AAZ_drevniy={
+		name=AAZ_drevniy
+		portraits={
+			civilian={
+				large="gfx/leaders/AAZ/drevniy.dds"
+			}
+		}
+		country_leader={
+			ideology=primitivism
+			traits={  }
+			expire="1965.1.1.1"
+		}
+	}
+}

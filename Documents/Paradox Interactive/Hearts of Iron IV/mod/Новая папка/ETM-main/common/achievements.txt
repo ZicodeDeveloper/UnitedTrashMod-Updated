@@ -1,0 +1,4 @@
+# ETM-main 1.20 port: achievements intentionally empty.
+# Original file was a ~2023 vanilla copy (171 entries); in 1.20 its triggers reference
+# vanilla tags/ideologies/focuses this total conversion does not have, and its entry
+# ids no longer match the game achievement database ("Invalid achievement" spam).

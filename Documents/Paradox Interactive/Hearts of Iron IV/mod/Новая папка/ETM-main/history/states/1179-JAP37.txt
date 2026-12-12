@@ -1,0 +1,21 @@
+state={
+	id=1179
+	name="STATE_1179"
+        manpower = 500000
+	state_category = town # ETM port: missing in original file
+ 
+        history={
+		owner = BOM
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+                        arms_factory = 1
+			}
+				add_core_of = BOM
+}
+	provinces={
+		2987 3014 3086 
+	}
+
+
+}

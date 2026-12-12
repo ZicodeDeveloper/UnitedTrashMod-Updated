@@ -1,0 +1,59 @@
+capital = 1124
+
+#oob = "KNR_0002"
+
+set_research_slots = 2
+add_ideas = {
+}
+
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+}
+
+set_stability = 0.45
+set_war_support = 0.45
+
+
+set_politics = {
+	ruling_party = borshewism
+	elections_allowed = no
+}
+
+set_popularities = {
+	burjuism = 33
+	bidlo = 33
+	borshewism = 3
+	pahanism = 0
+}
+
+recruit_character = KNR_Альберт_Шпеер
+recruit_character = KNR_Дэн_Сяопин
+recruit_character = KNR_Комания_ИКЕЯ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

@@ -1,0 +1,38 @@
+state={
+	id=599
+	name="STATE_599"
+
+        resources={
+		aluminium=18
+		steel=26
+	}
+
+	provinces={
+		8581 8616 8630 8647 8674 8682 8707 8724 8758 8766 8797 8836 8856 
+	}
+
+	state_category = city
+
+	history={
+		owner = PAS
+		victory_points = {
+			8856 15 
+		}
+		victory_points = {
+			8581 5 
+		}	
+		victory_points = {
+			8682 40 
+		}		
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+			industrial_complex = 2
+		}
+		add_core_of = PAS
+                add_core_of = MUS
+	}
+
+	manpower=1509124
+	buildings_max_level_factor=1.000
+}

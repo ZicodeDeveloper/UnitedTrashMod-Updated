@@ -1,0 +1,2 @@
+KIL = "countries/Redmoskau.txt"
+ZHI = "countries/LDPR.txt"

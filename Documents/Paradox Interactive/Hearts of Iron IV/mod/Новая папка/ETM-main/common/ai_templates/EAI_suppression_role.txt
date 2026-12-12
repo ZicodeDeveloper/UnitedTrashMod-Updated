@@ -1,0 +1,26 @@
+############################################################################################################
+#	Expert AI mod templates
+############################################################################################################
+
+suppression_role = {
+	role = suppression
+	upgrade_prio = { 
+		base = 0
+		modifier = { add = 1 has_country_flag = EAI_suppression_template_upgrade }
+	}
+
+	SUPPRESSION_TEMPLATE = {
+		upgrade_prio = { factor = 10 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				cavalry = 1
+			}
+		}
+
+	}
+}

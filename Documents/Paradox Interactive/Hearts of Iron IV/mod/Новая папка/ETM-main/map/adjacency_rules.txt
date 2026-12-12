@@ -1,0 +1,2 @@
+# ETM port (1.20): no custom adjacency rules. adjacencies.csv uses no named rules.
+# (Previous content was a stray CSV header, rejected by the 1.20 parser.)

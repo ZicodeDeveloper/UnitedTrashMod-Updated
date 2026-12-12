@@ -1,0 +1,28 @@
+############################################################################################################
+#	Expert AI mod templates
+############################################################################################################
+
+garrison_role = {
+	role = garrison
+	upgrade_prio = { factor = 0 }
+
+	GARRISON_TEMPLATE = {
+		upgrade_prio = { factor = 10 }
+
+		# TEMPLATE
+		reinforce_prio = 0
+
+		target_template = {
+
+			regiments = {
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+			}
+		}
+
+	}
+}

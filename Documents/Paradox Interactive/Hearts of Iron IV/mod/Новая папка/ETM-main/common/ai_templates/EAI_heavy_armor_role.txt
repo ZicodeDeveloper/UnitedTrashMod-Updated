@@ -1,0 +1,1965 @@
+############################################################################################################
+#	Expert AI mod templates
+############################################################################################################
+
+### Starting templates
+
+heavy_armor_role_early = {
+	role = heavy_armor
+	upgrade_prio = { factor = 0 }
+
+	EVENT_HEAVY_ARMOR_TEMPLATE_1 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/armor_focus = global.EAI_HARM_FOCUS } check_variable = { EAI_FOCUS/LAND/attachment = global.EAI_HARM_ATTACHMENT } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				infantry = 3
+			}
+		}
+	}
+	EVENT_HEAVY_ARMOR_TEMPLATE_2 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/armor_focus = global.EAI_HARM_FOCUS } check_variable = { EAI_FOCUS/LAND/attachment = global.EAI_HARM_ATTACHMENT } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				infantry = 6
+			}
+		}
+	}
+}
+
+###
+
+Generic_heavy_armor_basic_template = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 1 } }
+	}
+
+	GENERIC_HEAVY_ARMOR_BASIC_20W = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 6
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+
+	}
+
+	GENERIC_HEAVY_ARMOR_BASIC_26W = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 8
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+
+	}
+
+	GENERIC_HEAVY_ARMOR_BASIC_40W = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 13
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+
+	}
+}
+
+### Mobile Warfare
+
+Mobile_warfare_20w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 11 } }
+	}
+
+	### design A
+
+	MW_HEAVY_ARMOR_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_20_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	MW_HEAVY_ARMOR_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_20_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	MW_HEAVY_ARMOR_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_20_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 1
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Mobile_warfare_26w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 12 } }
+	}
+
+	### design A
+
+	MW_HEAVY_ARMOR_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 2
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_26_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	MW_HEAVY_ARMOR_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 2
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_26_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	MW_HEAVY_ARMOR_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 2
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_26_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 1
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Mobile_warfare_40w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 13 } }
+	}
+
+	### design A
+
+	MW_HEAVY_ARMOR_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 6
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 3
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_40_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 3
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	MW_HEAVY_ARMOR_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_artillery_brigade = 6
+				heavy_sp_anti_air_brigade = 2
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_40_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 6
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	MW_HEAVY_ARMOR_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 7
+				heavy_sp_anti_air_brigade = 3
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_HEAVY_ARMOR_TEMPLATE_40_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 1332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 7
+				heavy_sp_anti_air_brigade = 3
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+### Superior Firepower
+
+Superior_firepower_20w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 21 } }
+	}
+
+	### design A
+
+	SF_HEAVY_ARMOR_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_20_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	SF_HEAVY_ARMOR_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_20_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	SF_HEAVY_ARMOR_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_20_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 1
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+}
+
+Superior_firepower_26w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 22 } }
+	}
+
+	### design A
+
+	SF_HEAVY_ARMOR_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 2
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_26_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	SF_HEAVY_ARMOR_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 2
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_26_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	SF_HEAVY_ARMOR_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_26_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 1
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+}
+
+Superior_firepower_40w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 23 } }
+	}
+
+	### design A
+
+	SF_HEAVY_ARMOR_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 6
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 2
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_40_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	SF_HEAVY_ARMOR_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 2
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_40_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	SF_HEAVY_ARMOR_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 6
+				heavy_sp_anti_air_brigade = 2
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_HEAVY_ARMOR_TEMPLATE_40_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 2332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 6
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				artillery = 1
+				maintenance_company = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+}
+
+### Grand Battleplan
+
+Grand_battleplan_20w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 31 } }
+	}
+
+	### design A
+
+	GB_HEAVY_ARMOR_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_20_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	GB_HEAVY_ARMOR_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_20_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 4
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	GB_HEAVY_ARMOR_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_20_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 1
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Grand_battleplan_26w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 32 } }
+	}
+
+	### design A
+
+	GB_HEAVY_ARMOR_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 2
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_26_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 2
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	GB_HEAVY_ARMOR_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 2
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_26_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 3
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	GB_HEAVY_ARMOR_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_26_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 1
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Grand_battleplan_40w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 33 } }
+	}
+
+	### design A
+
+	GB_HEAVY_ARMOR_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 6
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 2
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_40_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	GB_HEAVY_ARMOR_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 2
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_40_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	GB_HEAVY_ARMOR_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_artillery_brigade = 6
+				heavy_sp_anti_air_brigade = 2
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_HEAVY_ARMOR_TEMPLATE_40_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 3332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_artillery_brigade = 6
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+### Mass Assault
+
+Mass_assault_20w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 41 } }
+	}
+
+	### basic
+
+	MA_HEAVY_ARMOR_TEMPLATE_20_BASIC = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4100 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				infantry = 4
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design A
+
+	MA_HEAVY_ARMOR_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 4
+				heavy_sp_anti_air_brigade = 1
+				infantry = 4
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_HEAVY_ARMOR_TEMPLATE_20_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 4
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	MA_HEAVY_ARMOR_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_anti_air_brigade = 1
+				infantry = 5
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_HEAVY_ARMOR_TEMPLATE_20_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 5
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	MA_HEAVY_ARMOR_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 3
+				heavy_sp_anti_air_brigade = 1
+				infantry = 3
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_HEAVY_ARMOR_TEMPLATE_20_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 2
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+				infantry = 3
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Mass_assault_40w_heavy_armor_role = {
+	role = heavy_armor
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_HEAVY_ARMOR_ROLE value = 43 } }
+	}
+
+	### basic
+
+	MA_HEAVY_ARMOR_TEMPLATE_40_BASIC = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4300 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 8
+				infantry = 9
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design A
+
+	MA_HEAVY_ARMOR_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 8
+				heavy_sp_anti_air_brigade = 2
+				infantry = 9
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_HEAVY_ARMOR_TEMPLATE_40_A_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 7
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 9
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design B
+
+	MA_HEAVY_ARMOR_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 6
+				heavy_sp_anti_air_brigade = 2
+				infantry = 11
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_HEAVY_ARMOR_TEMPLATE_40_B_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 11
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### design C
+
+	MA_HEAVY_ARMOR_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 6
+				heavy_sp_anti_air_brigade = 2
+				infantry = 7
+				artillery_brigade = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_HEAVY_ARMOR_TEMPLATE_40_C_AP = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_HEAVY_ARMOR_TEMPLATE value = 4332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				heavy_armor = 5
+				heavy_sp_anti_air_brigade = 2
+				heavy_tank_destroyer_brigade = 1
+				infantry = 7
+				artillery_brigade = 5
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}

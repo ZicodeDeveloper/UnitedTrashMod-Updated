@@ -1,0 +1,27 @@
+
+state={
+	id=565
+	name="STATE_565"
+
+	history={
+		owner = MUS
+		victory_points = {
+			10817 10 
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+
+		}
+		add_core_of = MUS
+                add_core_of = PAS
+
+	}
+
+	provinces={
+		10667 10699 10817 10860 10436 10284 10437 10532   
+	}
+	manpower=1589460
+	buildings_max_level_factor=1.000
+	state_category=town
+}

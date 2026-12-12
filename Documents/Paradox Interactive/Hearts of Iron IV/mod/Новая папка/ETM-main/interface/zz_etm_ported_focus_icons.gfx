@@ -1,0 +1,428 @@
+spriteTypes = {
+	# ETM port (1.20): focus icon sprites referenced by focus trees but never defined.
+	# Texture matches come from existing gfx/interface/goals art.
+	spriteType = {
+		name = "DDR_elections_1"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "DDR_elections_2"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "DDR_elections_3"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "DDR_elections_4"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "DDR_elections_5"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_Blyat_u_nas_ekonomika_v_zhope"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_CHVK_dream"
+		texturefile = "gfx/interface/goals/CHVK_dream.dds"
+	}
+	spriteType = {
+		name = "GFX_Chitay_Pushkina_dolboeb"
+		texturefile = "gfx/interface/goals/Chitay_Pushkina_dolboeb.dds"
+	}
+	spriteType = {
+		name = "GFX_Dochinit_dorogi"
+		texturefile = "gfx/interface/goals/Dochinit_dorogi.dds"
+	}
+	spriteType = {
+		name = "GFX_Ekonomika_v_zhope"
+		texturefile = "gfx/interface/goals/Ekonomika_v_zhope.dds"
+	}
+	spriteType = {
+		name = "GFX_Fabrika_po_proizvodstvu_sukharikov"
+		texturefile = "gfx/interface/goals/Fabrika_po_proizvodstvu_sukharikov.dds"
+	}
+	spriteType = {
+		name = "GFX_Industrializatsia_i_spaivanie"
+		texturefile = "gfx/interface/goals/Industrializatsia_i_spaivanie.dds"
+	}
+	spriteType = {
+		name = "GFX_LET_6"
+		texturefile = "gfx/interface/ideas/idea_LET_6.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_BSfest"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_ZILS"
+		texturefile = "gfx/interface/goals/MOS_ZILS.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_0001"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_d1"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_kaef"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_lq"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_mosd1"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_noimosd1"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_sd4"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_sd5"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_cau_zeld1"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_corrupt"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_liberda"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_naval"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_promka4"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_promka5"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_promka_mcd"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_shkila"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MOS_soins"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_MUS_16"
+		texturefile = "gfx/interface/goals/MUS_16.dds"
+	}
+	spriteType = {
+		name = "GFX_MUS_2"
+		texturefile = "gfx/interface/goals/MUS_2.dds"
+	}
+	spriteType = {
+		name = "GFX_MUS_20"
+		texturefile = "gfx/interface/goals/MUS_20.dds"
+	}
+	spriteType = {
+		name = "GFX_Na_rabotu_gryaznye_chervi"
+		texturefile = "gfx/interface/goals/Na_rabotu_gryaznye_chervi.dds"
+	}
+	spriteType = {
+		name = "GFX_Nikhuya_esche_yacheyochka"
+		texturefile = "gfx/interface/goals/Nikhuya_esche_yacheyochka.dds"
+	}
+	spriteType = {
+		name = "GFX_Otkryt_sex_shopy"
+		texturefile = "gfx/interface/goals/Otkryt_sex_shopy.dds"
+	}
+	spriteType = {
+		name = "GFX_PENETRATION"
+		texturefile = "gfx/interface/goals/PENETRATION.dds"
+	}
+	spriteType = {
+		name = "GFX_Proizvodstvo_strelyayuschikh_dildo"
+		texturefile = "gfx/interface/goals/Proizvodstvo_strelyayuschikh_dildo.dds"
+	}
+	spriteType = {
+		name = "GFX_Ryt_glubokie_shakhty"
+		texturefile = "gfx/interface/goals/Ryt_glubokie_shakhty.dds"
+	}
+	spriteType = {
+		name = "GFX_Sozdanie_termoyadernogo_snyusa"
+		texturefile = "gfx/interface/goals/Sozdanie_termoyadernogo_snyusa.dds"
+	}
+	spriteType = {
+		name = "GFX_Stavka_na_gumanitarov"
+		texturefile = "gfx/interface/goals/Stavka_na_gumanitarov.dds"
+	}
+	spriteType = {
+		name = "GFX_Stavka_na_tekhnarey"
+		texturefile = "gfx/interface/goals/Stavka_na_tekhnarey.dds"
+	}
+	spriteType = {
+		name = "GFX_Vvesti_EGE"
+		texturefile = "gfx/interface/goals/Vvesti_EGE.dds"
+	}
+	spriteType = {
+		name = "GFX_Yacheyochka"
+		texturefile = "gfx/interface/goals/Yacheyochka.dds"
+	}
+	spriteType = {
+		name = "GFX_Zagnat_lyudey_v_ebanye_shkily"
+		texturefile = "gfx/interface/goals/Zagnat_lyudey_v_ebanye_shkily.dds"
+	}
+	spriteType = {
+		name = "GFX_Zakupit_kompyutery_dlya_ucheby"
+		texturefile = "gfx/interface/goals/Zakupit_kompyutery_dlya_ucheby.dds"
+	}
+	spriteType = {
+		name = "GFX_Zalatat_yamy_v_dorogakh"
+		texturefile = "gfx/interface/goals/Zalatat_yamy_v_dorogakh.dds"
+	}
+	spriteType = {
+		name = "GFX_Zavod_kostyumov_dlya_sexualnykh_igrisch"
+		texturefile = "gfx/interface/goals/Zavod_kostyumov_dlya_sexualnykh_igrisch.dds"
+	}
+	spriteType = {
+		name = "GFX_apolit_wins"
+		texturefile = "gfx/interface/goals/apolit_wins.dds"
+	}
+	spriteType = {
+		name = "GFX_army_colleges"
+		texturefile = "gfx/interface/goals/army_colleges.dds"
+	}
+	spriteType = {
+		name = "GFX_army_of_skins"
+		texturefile = "gfx/interface/goals/army_of_skins.dds"
+	}
+	spriteType = {
+		name = "GFX_atlants_wins"
+		texturefile = "gfx/interface/goals/atlants_wins.dds"
+	}
+	spriteType = {
+		name = "GFX_autism_in_alliance"
+		texturefile = "gfx/interface/goals/autism_in_alliance.dds"
+	}
+	spriteType = {
+		name = "GFX_bidloism"
+		texturefile = "gfx/interface/goals/bidloism.dds"
+	}
+	spriteType = {
+		name = "GFX_big_ships"
+		texturefile = "gfx/interface/goals/big_ships.dds"
+	}
+	spriteType = {
+		name = "GFX_cannon_fodder_doctrine"
+		texturefile = "gfx/interface/goals/cannon_fodder_doctrine.dds"
+	}
+	spriteType = {
+		name = "GFX_cas_planes"
+		texturefile = "gfx/interface/goals/cas_planes.dds"
+	}
+	spriteType = {
+		name = "GFX_cooperate_with_mafia"
+		texturefile = "gfx/interface/goals/cooperate_with_mafia.dds"
+	}
+	spriteType = {
+		name = "GFX_craft_UAZik"
+		texturefile = "gfx/interface/goals/craft_UAZik.dds"
+	}
+	spriteType = {
+		name = "GFX_death_to_ships"
+		texturefile = "gfx/interface/goals/death_to_ships.dds"
+	}
+	spriteType = {
+		name = "GFX_f_r_i_e_n_d_s"
+		texturefile = "gfx/interface/goals/f_r_i_e_n_d_s.dds"
+	}
+	spriteType = {
+		name = "GFX_fast_planes"
+		texturefile = "gfx/interface/goals/fast_planes.dds"
+	}
+	spriteType = {
+		name = "GFX_fat_planes"
+		texturefile = "gfx/interface/goals/fat_planes.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_collectivist_ethos_focus"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_football_forever"
+		texturefile = "gfx/interface/goals/football_forever.dds"
+	}
+	spriteType = {
+		name = "GFX_form_OMON"
+		texturefile = "gfx/interface/goals/form_OMON.dds"
+	}
+	spriteType = {
+		name = "GFX_free_market"
+		texturefile = "gfx/interface/goals/free_market.dds"
+	}
+	spriteType = {
+		name = "GFX_give_stick_to_degenerates"
+		texturefile = "gfx/interface/goals/give_stick_to_degenerates.dds"
+	}
+	spriteType = {
+		name = "GFX_gpolitcorrect_zombies"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_gypsy_money"
+		texturefile = "gfx/interface/goals/gypsy_money.dds"
+	}
+	spriteType = {
+		name = "GFX_improve_equip"
+		texturefile = "gfx/interface/goals/improve_equip.dds"
+	}
+	spriteType = {
+		name = "GFX_improve_mortars"
+		texturefile = "gfx/interface/goals/improve_mortars.dds"
+	}
+	spriteType = {
+		name = "GFX_kolkhozniks"
+		texturefile = "gfx/interface/goals/kolkhozniks.dds"
+	}
+	spriteType = {
+		name = "GFX_kuzia_project"
+		texturefile = "gfx/interface/goals/kuzia_project.dds"
+	}
+	spriteType = {
+		name = "GFX_leftist_wins"
+		texturefile = "gfx/interface/goals/leftist_wins.dds"
+	}
+	spriteType = {
+		name = "GFX_lenin_books"
+		texturefile = "gfx/interface/goals/lenin_books.dds"
+	}
+	spriteType = {
+		name = "GFX_make_mortars"
+		texturefile = "gfx/interface/goals/make_mortars.dds"
+	}
+	spriteType = {
+		name = "GFX_mobile_doctrine"
+		texturefile = "gfx/interface/goals/mobile_doctrine.dds"
+	}
+	spriteType = {
+		name = "GFX_net_tech"
+		texturefile = "gfx/interface/goals/focus_generic_communist.dds"
+	}
+	spriteType = {
+		name = "GFX_omfg_missions"
+		texturefile = "gfx/interface/goals/omfg_missions.dds"
+	}
+	spriteType = {
+		name = "GFX_openvodka"
+		texturefile = "gfx/interface/goals/openvodka.dds"
+	}
+	spriteType = {
+		name = "GFX_paper_planes"
+		texturefile = "gfx/interface/goals/paper_planes.dds"
+	}
+	spriteType = {
+		name = "GFX_pogrom_books"
+		texturefile = "gfx/interface/goals/pogrom_books.dds"
+	}
+	spriteType = {
+		name = "GFX_politsrach"
+		texturefile = "gfx/interface/goals/politsrach.dds"
+	}
+	spriteType = {
+		name = "GFX_potatoes"
+		texturefile = "gfx/interface/goals/potatoes.dds"
+	}
+	spriteType = {
+		name = "GFX_power_superior_officer"
+		texturefile = "gfx/interface/goals/power_superior_officer.dds"
+	}
+	spriteType = {
+		name = "GFX_premium_cruisers"
+		texturefile = "gfx/interface/goals/premium_cruisers.dds"
+	}
+	spriteType = {
+		name = "GFX_privatization"
+		texturefile = "gfx/interface/goals/privatization.dds"
+	}
+	spriteType = {
+		name = "GFX_radical_centrism"
+		texturefile = "gfx/interface/goals/radical_centrism.dds"
+	}
+	spriteType = {
+		name = "GFX_ships_defenders"
+		texturefile = "gfx/interface/goals/ships_defenders.dds"
+	}
+	spriteType = {
+		name = "GFX_shoot_pederastians"
+		texturefile = "gfx/interface/goals/shoot_pederastians.dds"
+	}
+	spriteType = {
+		name = "GFX_skins_wins"
+		texturefile = "gfx/interface/goals/skins_wins.dds"
+	}
+	spriteType = {
+		name = "GFX_small_ships"
+		texturefile = "gfx/interface/goals/small_ships.dds"
+	}
+	spriteType = {
+		name = "GFX_stado_wins"
+		texturefile = "gfx/interface/goals/stado_wins.dds"
+	}
+	spriteType = {
+		name = "GFX_stole_abramses"
+		texturefile = "gfx/interface/goals/stole_abramses.dds"
+	}
+	spriteType = {
+		name = "GFX_stole_rockets_blueprints"
+		texturefile = "gfx/interface/goals/stole_rockets_blueprints.dds"
+	}
+	spriteType = {
+		name = "GFX_superior_firepower"
+		texturefile = "gfx/interface/goals/superior_firepower.dds"
+	}
+	spriteType = {
+		name = "GFX_tanks_online"
+		texturefile = "gfx/interface/goals/tanks_online.dds"
+	}
+	spriteType = {
+		name = "GFX_u_boats_yeee"
+		texturefile = "gfx/interface/goals/u_boats_yeee.dds"
+	}
+	spriteType = {
+		name = "GFX_visit_public"
+		texturefile = "gfx/interface/goals/visit_public.dds"
+	}
+	spriteType = {
+		name = "GFX_which_ships"
+		texturefile = "gfx/interface/goals/which_ships.dds"
+	}
+	spriteType = {
+		name = "GFX_workers_in_McDonalds"
+		texturefile = "gfx/interface/goals/workers_in_McDonalds.dds"
+	}
+	spriteType = {
+		name = "GFX_young_wins"
+		texturefile = "gfx/interface/goals/young_wins.dds"
+	}
+	spriteType = {
+		name = "politics_not_for_young_minds"
+		texturefile = "gfx/interface/goals/politics_not_for_young_minds.dds"
+	}
+}

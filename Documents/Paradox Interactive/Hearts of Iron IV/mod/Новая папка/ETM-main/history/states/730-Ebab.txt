@@ -1,0 +1,33 @@
+state={
+	id=730
+	name="STATE_730"
+	manpower = 10548050
+	
+	state_category = rural
+
+	history={
+		victory_points = {
+			10738 5
+		}
+		victory_points = {
+			10779 5
+		}
+		victory_points = {
+			10942 30
+		}
+		owner = AAZ
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+
+		}
+
+		add_core_of = AAZ
+	}
+
+	provinces={
+		10555 10641 10674 10738 10779 10843 10921 10942 
+	}
+}

@@ -1,0 +1,25 @@
+
+state={
+	id=457
+	name="STATE_457"
+	provinces={
+		18643 
+	20782 20783 }
+
+	state_category = rural
+	resources={
+		steel=4
+	}
+
+	history={
+		owner = UCH
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+		add_core_of = UCH
+	}
+
+	manpower=212445
+	buildings_max_level_factor=1.000
+}

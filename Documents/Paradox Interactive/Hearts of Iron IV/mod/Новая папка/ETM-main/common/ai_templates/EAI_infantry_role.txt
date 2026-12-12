@@ -1,0 +1,1294 @@
+############################################################################################################ 
+#	Expert AI mod templates
+############################################################################################################ 
+
+### Starting templates
+
+infantry_role_early = {
+	role = infantry
+	upgrade_prio = { factor = 0 }
+
+
+	EARLY_INFANTRY_TEMPLATE_GER = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_ITA = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 6
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_JAP = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+			}
+
+			support = {
+				engineer = 1
+				recon = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_ENG = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_FRA = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+			}
+
+			support = {
+				artillery = 1
+				engineer = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_USA = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+			}
+
+			support = {
+				artillery = 1
+				engineer = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_USA_2 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+			}
+
+			support = {
+				artillery = 1
+				engineer = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_SOV = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+			}
+
+			support = {
+				artillery = 1
+			}
+		}
+	}
+
+	EARLY_INFANTRY_TEMPLATE_POL = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+			}
+
+			support = {
+				recon = 1
+			}
+		}
+	}
+
+	######
+
+	EARLY_INFANTRY_TEMPLATE_10 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 4
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_11 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 3
+				cavalry = 1
+			}
+
+			support = {
+				engineer = 3
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_12 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 3
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_13 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 2
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_14 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 6
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_16 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 6
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_17 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 5
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_19 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				infantry = 2
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_20 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 0
+
+		target_template = {
+
+			regiments = {
+				infantry = 3
+				cavalry = 3
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_21 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 3
+				cavalry = 3
+			}
+		}
+	}
+}
+
+infantry_role_early_2 = {
+	role = infantry
+	upgrade_prio = { factor = 0 }
+
+	EARLY_INFANTRY_TEMPLATE = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_2 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_6 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+			}
+		}
+	}
+	EARLY_INFANTRY_TEMPLATE_9 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+			}
+		}
+	}
+}
+
+### Cheap template
+
+Cheap_infantry_role = {
+	role = infantry
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_INFANTRY_ROLE value = -1 } }
+	}
+
+	CHEAP_INFANTRY_TEMPLATE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = -1 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+			}
+		}
+
+	}
+}
+
+### Generic
+
+Generic_20w_infantry_role = {
+	role = infantry
+	upgrade_prio = {
+		base = 0
+
+		modifier = { factor = 0 NOT = { EAI_infantry_design_priorities = yes } }
+		
+		modifier = { add = 1 has_country_flag = { flag = EAI_INFANTRY_ROLE value = 1 } }
+	}
+
+	### defense
+
+	GENERIC_INFANTRY_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_20_A_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+				anti_air = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	GENERIC_INFANTRY_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 7
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_20_B_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				artillery_brigade = 1
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### offense
+
+	GENERIC_INFANTRY_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 4
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_20_C_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 5
+				artillery_brigade = 3
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Generic_26w_infantry_role = {
+	role = infantry
+	upgrade_prio = {
+		base = 0
+
+		modifier = { factor = 0 NOT = { EAI_infantry_design_priorities = yes } }
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_INFANTRY_ROLE value = 2 } }
+	}
+
+	### defense
+
+	GENERIC_INFANTRY_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_26_A_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	GENERIC_INFANTRY_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_26_B_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				artillery_brigade = 2
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### offense
+
+	GENERIC_INFANTRY_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 6
+				artillery_brigade = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_26_C_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 7
+				artillery_brigade = 4
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Generic_40w_infantry_role = {
+	role = infantry
+	upgrade_prio = {
+		base = 0
+
+		modifier = { factor = 0 NOT = { EAI_infantry_design_priorities = yes } }
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_INFANTRY_ROLE value = 3 } }
+	}
+
+	### defense
+
+	GENERIC_INFANTRY_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 20
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_40_A_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 20
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	GENERIC_INFANTRY_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 14
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_40_B_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 14
+				artillery_brigade = 4
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### offense
+	
+	GENERIC_INFANTRY_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_40_C_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 6
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+}
+
+Generic_10w_infantry_role = {
+	role = infantry
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_INFANTRY_ROLE value = 4 } }
+	}
+
+	######################################################## cheap version
+
+	GENERIC_INFANTRY_TEMPLATE_10_A_REGULAR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 411 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 5
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_10_A_LARGE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 412 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 7
+			}
+		}
+
+	}
+
+	######################################################## upgraded version
+
+	GENERIC_INFANTRY_TEMPLATE_10_A_REGULAR_UPGRADE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 421 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	GENERIC_INFANTRY_TEMPLATE_10_A_LARGE_UPGRADE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 422 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 7
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+}
+
+### Mass Assault
+
+Mass_assault_20w_infantry_role = {
+	role = infantry
+	upgrade_prio = {
+		base = 0
+
+		modifier = { factor = 0 NOT = { EAI_infantry_design_priorities = yes } }
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_INFANTRY_ROLE value = 41 } }
+	}
+
+	### defense
+
+	MA_INFANTRY_TEMPLATE_20_A_REGULAR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_A_LARGE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	MA_INFANTRY_TEMPLATE_20_B_REGULAR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 7
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_B_LARGE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### offense
+
+	MA_INFANTRY_TEMPLATE_20_C_REGULAR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 4
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_C_LARGE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 5
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+}
+
+Mass_assault_40w_infantry_role = {
+	role = infantry
+	upgrade_prio = {
+		base = 0
+
+		modifier = { factor = 0 NOT = { EAI_infantry_design_priorities = yes } }
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_INFANTRY_ROLE value = 43 } }
+	}
+
+	### defense
+
+	MA_INFANTRY_TEMPLATE_40_A_REGULAR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 20
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_A_LARGE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 25
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	MA_INFANTRY_TEMPLATE_40_B_REGULAR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 14
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_B_LARGE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 18
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### offense
+
+	MA_INFANTRY_TEMPLATE_40_C_REGULAR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				artillery_brigade = 7
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_C_LARGE = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_INFANTRY_TEMPLATE value = 4332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				artillery_brigade = 8
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+}

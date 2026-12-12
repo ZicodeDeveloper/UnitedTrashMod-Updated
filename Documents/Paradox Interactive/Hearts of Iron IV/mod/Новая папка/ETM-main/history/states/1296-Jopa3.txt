@@ -1,0 +1,10 @@
+state={
+	id=1296
+	name="STATE_1296"
+	provinces={
+		1539 
+	}
+	manpower=1000
+	state_category = wasteland # ETM port: missing in original file
+	buildings_max_level_factor=1.000
+}

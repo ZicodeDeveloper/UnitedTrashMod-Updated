@@ -1,0 +1,24 @@
+state={
+	id=550
+	name="STATE_550"
+	provinces={
+		20923
+	}
+
+	state_category = large_town
+
+	history={
+		owner = MUS
+		                             # Болонья теперь тут
+		buildings = {
+			infrastructure = 4
+			arms_factory = 2
+			industrial_complex = 2
+		}
+		add_core_of = MUS
+		add_core_of = PAS
+	}
+
+	manpower=269310
+	buildings_max_level_factor=1.000
+}

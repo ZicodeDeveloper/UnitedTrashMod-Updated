@@ -1,0 +1,2833 @@
+############################################################################################################
+#	Expert AI mod templates
+############################################################################################################
+
+anti_tank_role_early = {
+	role = anti_tank
+	upgrade_prio = { factor = 0 }
+
+	EARLY_ANTI_TANK_TEMPLATE_1 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_2 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				medium_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_3 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				heavy_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_3 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				heavy_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_4 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_tank_destroyer_brigade = 2
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_5 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				heavy_tank_destroyer_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_6 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_tank_destroyer_brigade = 2
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_7 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				anti_tank_brigade = 3
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_8 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				artillery_brigade = 4
+				medium_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_9 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_10 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 14
+				medium_tank_destroyer_brigade = 2
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_11 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 5
+				heavy_tank_destroyer_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_12 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 4
+				medium_tank_destroyer_brigade = 3
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_12 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				anti_tank_brigade = 1
+				light_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_13 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				medium_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_14 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				heavy_sp_anti_air_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_15 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				medium_tank_destroyer_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_15 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				heavy_tank_destroyer_brigade = 1
+			}
+		}
+	}
+	EARLY_ANTI_TANK_TEMPLATE_15 = {
+		upgrade_prio = { factor = 0.01 }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 1
+			}
+		}
+	}
+}
+
+### Mobile Warfare
+
+Mobile_warfare_20w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 11 } }
+	}
+
+	### AT design
+	MW_INFANTRY_TEMPLATE_20_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 1
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_INFANTRY_TEMPLATE_20_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_INFANTRY_TEMPLATE_20_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1113 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				anti_tank_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	MW_INFANTRY_TEMPLATE_20_MSPAA_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	MW_INFANTRY_TEMPLATE_20_HSPAA_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	MW_INFANTRY_TEMPLATE_20_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1141 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Mobile_warfare_26w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 12 } }
+	}
+
+	### AT design
+	MW_INFANTRY_TEMPLATE_26_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_INFANTRY_TEMPLATE_26_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_INFANTRY_TEMPLATE_26_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1213 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 5
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	MW_INFANTRY_TEMPLATE_26_MSPAA_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	MW_INFANTRY_TEMPLATE_26_HSPAA_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	MW_INFANTRY_TEMPLATE_26_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1241 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Mobile_warfare_40w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 13 } }
+	}
+
+	### AT design
+	MW_INFANTRY_TEMPLATE_40_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				anti_tank_brigade = 3
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_INFANTRY_TEMPLATE_40_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 5
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MW_INFANTRY_TEMPLATE_40_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1313 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 7
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	MW_INFANTRY_TEMPLATE_40_MSPAA_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	MW_INFANTRY_TEMPLATE_40_HSPAA_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				heavy_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	MW_INFANTRY_TEMPLATE_40_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 1341 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				modern_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+### Superior Firepower
+
+Superior_firepower_20w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 21 } }
+	}
+
+	### AT design
+	SF_INFANTRY_TEMPLATE_20_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 1
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_INFANTRY_TEMPLATE_20_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_INFANTRY_TEMPLATE_20_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2113 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				anti_tank_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	SF_MOTORIZED_TEMPLATE_20_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 1
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_20_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 6
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 2
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	SF_INFANTRY_TEMPLATE_20_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	SF_INFANTRY_TEMPLATE_20_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2141 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_20_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2151 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+				modern_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+}
+
+Superior_firepower_26w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 22 } }
+	}
+
+	### AT design
+	SF_INFANTRY_TEMPLATE_26_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_INFANTRY_TEMPLATE_26_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_INFANTRY_TEMPLATE_26_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2213 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 5
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	SF_MOTORIZED_TEMPLATE_26_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 2
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_26_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 3
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	SF_INFANTRY_TEMPLATE_26_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	SF_INFANTRY_TEMPLATE_26_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2241 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_26_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2251 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 8
+				modern_sp_anti_air_brigade = 2
+				modern_tank_destroyer_brigade = 1
+				modern_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+}
+
+Superior_firepower_40w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 23 } }
+	}
+
+	### AT design
+	SF_INFANTRY_TEMPLATE_40_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				anti_tank_brigade = 3
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_INFANTRY_TEMPLATE_40_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 5
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_INFANTRY_TEMPLATE_40_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2313 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 7
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	SF_MOTORIZED_TEMPLATE_40_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 14
+				medium_sp_anti_air_brigade = 2
+				medium_tank_destroyer_brigade = 2
+				medium_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_40_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				medium_sp_anti_air_brigade = 2
+				medium_tank_destroyer_brigade = 3
+				medium_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	SF_INFANTRY_TEMPLATE_40_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	SF_INFANTRY_TEMPLATE_40_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2341 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 5
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_40_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 2351 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 14
+				modern_sp_anti_air_brigade = 2
+				modern_tank_destroyer_brigade = 2
+				modern_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				artillery = 1
+				rocket_artillery = 1
+			}
+		}
+
+	}
+}
+
+### Grand Battleplan
+
+Grand_battleplan_20w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 31 } }
+	}
+
+	### AT design
+	GB_INFANTRY_TEMPLATE_20_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 1
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_INFANTRY_TEMPLATE_20_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_INFANTRY_TEMPLATE_20_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3113 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				anti_tank_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	GB_MOTORIZED_TEMPLATE_20_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 1
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_20_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 6
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 2
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	GB_INFANTRY_TEMPLATE_20_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	GB_INFANTRY_TEMPLATE_20_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3141 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_20_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3151 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+				modern_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Grand_battleplan_26w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 32 } }
+	}
+
+	### AT design
+	GB_INFANTRY_TEMPLATE_26_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_INFANTRY_TEMPLATE_26_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_INFANTRY_TEMPLATE_26_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3213 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 5
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	GB_MOTORIZED_TEMPLATE_26_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 2
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_26_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 8
+				medium_sp_anti_air_brigade = 1
+				medium_tank_destroyer_brigade = 3
+				medium_sp_artillery_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	GB_INFANTRY_TEMPLATE_26_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	GB_INFANTRY_TEMPLATE_26_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3241 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_26_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3251 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 8
+				modern_sp_anti_air_brigade = 2
+				modern_tank_destroyer_brigade = 1
+				modern_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Grand_battleplan_40w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 33 } }
+	}
+
+	### AT design
+	GB_INFANTRY_TEMPLATE_40_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				anti_tank_brigade = 3
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_INFANTRY_TEMPLATE_40_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 5
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_INFANTRY_TEMPLATE_40_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3313 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 7
+				artillery_brigade = 3
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	GB_MOTORIZED_TEMPLATE_40_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 14
+				medium_sp_anti_air_brigade = 2
+				medium_tank_destroyer_brigade = 2
+				medium_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_40_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				medium_sp_anti_air_brigade = 2
+				medium_tank_destroyer_brigade = 3
+				medium_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	GB_INFANTRY_TEMPLATE_40_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 5
+				heavy_sp_anti_air_brigade = 1
+				heavy_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	GB_INFANTRY_TEMPLATE_40_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3341 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 5
+				modern_sp_anti_air_brigade = 1
+				modern_tank_destroyer_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_40_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 3351 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				motorized = 14
+				modern_sp_anti_air_brigade = 2
+				modern_tank_destroyer_brigade = 2
+				modern_sp_artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+### Mass Assault
+
+Mass_assault_20w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 41 } }
+	}
+
+	################## 20w without infantry width reduction
+
+	### AT design
+	MA_INFANTRY_TEMPLATE_20_REGULAR_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				anti_tank_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_REGULAR_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_REGULAR_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4113 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				anti_tank_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	MA_INFANTRY_TEMPLATE_20_REGULAR_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				medium_tank_destroyer_brigade = 1
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_REGULAR_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				medium_tank_destroyer_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	MA_INFANTRY_TEMPLATE_20_REGULAR_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				heavy_tank_destroyer_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_REGULAR_HTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				heavy_tank_destroyer_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	MA_INFANTRY_TEMPLATE_20_REGULAR_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4141 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 9
+				modern_tank_destroyer_brigade = 1
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_REGULAR_MODERN_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4142 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 8
+				modern_tank_destroyer_brigade = 2
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	################## 20w with infantry width reduction
+
+	### AT design
+	MA_INFANTRY_TEMPLATE_20_LARGE_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4151 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_LARGE_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4152 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_LARGE_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4153 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	MA_INFANTRY_TEMPLATE_20_LARGE_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4161 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				medium_tank_destroyer_brigade = 1
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_LARGE_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4162 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				medium_tank_destroyer_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	MA_INFANTRY_TEMPLATE_20_LARGE_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4171 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				heavy_tank_destroyer_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_LARGE_HTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4172 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				heavy_tank_destroyer_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	MA_INFANTRY_TEMPLATE_20_LARGE_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4181 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				modern_tank_destroyer_brigade = 1
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_20_LARGE_MODERN_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4182 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 10
+				modern_tank_destroyer_brigade = 2
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Mass_assault_40w_anti_tank_role = {
+	role = anti_tank
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_ANTI_TANK_ROLE value = 43 } }
+	}
+
+	################## 40w without infantry width reduction
+
+	### AT design
+	MA_INFANTRY_TEMPLATE_40_REGULAR_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				anti_tank_brigade = 3
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_REGULAR_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				anti_tank_brigade = 5
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_REGULAR_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4313 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				anti_tank_brigade = 7
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	MA_INFANTRY_TEMPLATE_40_REGULAR_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 4
+				medium_tank_destroyer_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_REGULAR_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 11
+				artillery_brigade = 4
+				medium_tank_destroyer_brigade = 4
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	MA_INFANTRY_TEMPLATE_40_REGULAR_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				heavy_tank_destroyer_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_REGULAR_HTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				heavy_tank_destroyer_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	MA_INFANTRY_TEMPLATE_40_REGULAR_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4341 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				modern_tank_destroyer_brigade = 1
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_REGULAR_MODERN_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4342 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				modern_tank_destroyer_brigade = 2
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	################## 40w with infantry width reduction
+
+	### AT design
+	MA_INFANTRY_TEMPLATE_40_LARGE_AT_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4351 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 16
+				anti_tank_brigade = 3
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_LARGE_AT_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4352 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 15
+				anti_tank_brigade = 5
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_LARGE_AT_3 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4353 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 14
+				anti_tank_brigade = 7
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				anti_air = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MTD design
+	MA_INFANTRY_TEMPLATE_40_LARGE_MTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4361 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 14
+				artillery_brigade = 4
+				medium_tank_destroyer_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_LARGE_MTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4362 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 13
+				artillery_brigade = 4
+				medium_tank_destroyer_brigade = 4
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### HTD design
+	MA_INFANTRY_TEMPLATE_40_LARGE_HTD_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4371 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				artillery_brigade = 6
+				heavy_tank_destroyer_brigade = 1
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_LARGE_HTD_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4372 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				artillery_brigade = 6
+				heavy_tank_destroyer_brigade = 2
+				heavy_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### modern TD design
+	MA_INFANTRY_TEMPLATE_40_LARGE_MODERN_1 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4381 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				artillery_brigade = 6
+				modern_tank_destroyer_brigade = 1
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_INFANTRY_TEMPLATE_40_LARGE_MODERN_2 = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_ANTI_TANK_TEMPLATE value = 4382 } } }
+
+		# TEMPLATE
+		reinforce_prio = 3
+
+		target_template = {
+
+			regiments = {
+				infantry = 12
+				artillery_brigade = 6
+				modern_tank_destroyer_brigade = 2
+				modern_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}

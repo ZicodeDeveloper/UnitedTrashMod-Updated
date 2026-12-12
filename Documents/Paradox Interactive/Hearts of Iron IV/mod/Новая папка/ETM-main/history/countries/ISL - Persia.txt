@@ -1,0 +1,51 @@
+﻿capital = 25
+
+#oob = "ISL_0002"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 5
+
+
+set_politics = {
+	ruling_party = pahanism 
+	last_election = "0001.1.1" 
+	election_frequency = 48 
+	elections_allowed = no 
+}
+
+set_popularities = {
+	bidlo = 35
+	pahanism = 75
+}
+
+recruit_character = ISL_prince_dastan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

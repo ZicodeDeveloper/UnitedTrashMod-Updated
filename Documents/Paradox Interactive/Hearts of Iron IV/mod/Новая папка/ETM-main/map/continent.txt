@@ -1,0 +1,18 @@
+continents = {
+	siberia
+	europe
+	amfrica
+	fennoscandia
+	eastan
+	islenia
+	fortnite
+	antarcherv
+	komerica
+	# 1.20 compatibility: vanilla continents referenced by DLC portrait files
+	north_america
+	south_america
+	australia
+	africa
+	asia
+	middle_east
+}

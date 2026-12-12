@@ -1,0 +1,119 @@
+# ETM port (1.20): name groups referenced by history/units but missing from the mod's names_divisions.
+# Generated as minimal groups with a fallback name so division templates load without errors.
+
+DNB_GAR_01 =
+{
+	name = "Garrison Divisions"
+	for_countries = { DNB }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+LET_INF_01 =
+{
+	name = "Infantry Divisions"
+	for_countries = { LET }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+LET_INF_02 =
+{
+	name = "Infantry Divisions"
+	for_countries = { LET }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+LET_GAR_01 =
+{
+	name = "Garrison Divisions"
+	for_countries = { LET }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+LET_GAR_02 =
+{
+	name = "Garrison Divisions"
+	for_countries = { LET }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+LET_MOT_01 =
+{
+	name = "Motorized Divisions"
+	for_countries = { LET }
+	can_use = { always = yes }
+	division_types = { "motorized" }
+	fallback_name = "%d. Division"
+}
+
+LET_MEC_01 =
+{
+	name = "Mechanized Divisions"
+	for_countries = { LET }
+	can_use = { always = yes }
+	division_types = { "mechanized" }
+	fallback_name = "%d. Division"
+}
+
+MAH_ARM_01 =
+{
+	name = "Armored Divisions"
+	for_countries = { MAH }
+	can_use = { always = yes }
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+	fallback_name = "%d. Division"
+}
+
+MAH_GAR_01 =
+{
+	name = "Garrison Divisions"
+	for_countries = { MAH }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+MAH_GAR_02 =
+{
+	name = "Garrison Divisions"
+	for_countries = { MAH }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+UNR_ARM_01 =
+{
+	name = "Armored Divisions"
+	for_countries = { UNR }
+	can_use = { always = yes }
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+	fallback_name = "%d. Division"
+}
+
+UNR_GAR_01 =
+{
+	name = "Garrison Divisions"
+	for_countries = { UNR }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}
+
+UNR_GAR_02 =
+{
+	name = "Garrison Divisions"
+	for_countries = { UNR }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d. Division"
+}

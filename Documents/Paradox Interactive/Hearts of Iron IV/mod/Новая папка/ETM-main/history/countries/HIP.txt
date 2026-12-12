@@ -1,0 +1,47 @@
+﻿capital = 107
+set_research_slots = 2
+set_stability = 0.7
+set_war_support = 0.4
+
+set_technology = {
+	infantry_weapons = 1
+	gwtank = 1
+	basic_light_tank = 1
+}
+set_politics = {
+	ruling_party = burjuism
+	last_election = "1.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	burjuism = 91
+	pahanism = 9
+}
+recruit_character = HIP_Хипарь
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

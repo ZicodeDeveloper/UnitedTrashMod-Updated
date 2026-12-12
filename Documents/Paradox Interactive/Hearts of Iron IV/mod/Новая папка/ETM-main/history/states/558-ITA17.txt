@@ -1,0 +1,27 @@
+state={
+	id=558
+	name="STATE_558"
+	resources={
+		aluminium=14.000
+	}
+
+	history={
+		owner = MUS
+		victory_points = { 10266 20 } # Турин
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+
+		}
+		add_core_of = MUS
+		add_core_of = PAS
+
+	}
+
+	provinces={
+		10552 10608 10651 10668 10714 10266 10372 
+	}
+	manpower=61650
+	buildings_max_level_factor=1.000
+	state_category=town
+}

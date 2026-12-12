@@ -1,0 +1,5 @@
+# ETM-main 1.20 port: intentionally empty override.
+# Vanilla FR_SCRIPTING_FULL_AUTOMATED.txt generates scripted localisation for vanilla
+# ideologies (fascism/communism/democratic/neutrality), vanilla autonomy states and
+# vanilla country tags - none of which exist in this total conversion. Loading it
+# produced ~200k validation errors per launch. This stub shadows the vanilla file.

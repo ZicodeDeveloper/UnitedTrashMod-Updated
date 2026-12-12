@@ -1,0 +1,103 @@
+capital = 1341
+
+oob = "LET_0002"
+
+set_research_slots = 3
+add_ideas = {
+	LET_Peremiriye
+	LET_Zhelezniy_Zanoves
+	LET_Nothing_To_Lose
+	LET_Sistema
+	LET_Corp
+	LET_Edinstvo_8
+	closed_economy
+	tot_economic_mobilisation
+}
+
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	paratroopers = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	gwtank = 1
+	basic_light_tank = 1
+	basic_heavy_tank = 1
+	basic_medium_tank = 1
+	early_fighter = 1
+	fighter1 = 1
+	early_bomber = 1
+	strategic_bomber1 = 1
+	naval_bomber1 = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+
+
+set_convoys = 150
+set_stability = 0.5
+set_war_support = 0.85
+
+
+set_politics = {
+	ruling_party = borshewism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	burjuism = 0
+	bidlo = 30
+	borshewism = 60
+	pahanism = 10
+}
+
+recruit_character = LET_ГРЯЗНЫЙ_ЧИТЕР_ЭТОГО__ПУТИ_НЕТ_В_ИГРЕ
+recruit_character = LET_Егор_Летов
+recruit_character = LET_Эдуард_Лимонов
+recruit_character = LET_Кузя_УО_Рябинов
+recruit_character = LET_Игорь_Жевтун
+recruit_character = LET_Евгений_Махно_Пьянов
+recruit_character = LET_Наталья_Чумакова
+recruit_character = LET_Сергей_Летов
+recruit_character = LET_Дмитрий_Язов
+recruit_character = LET_Коллективный_Рабочий_Совет
+recruit_character = LET_Греггори_Ли
+recruit_character = LET_Трипутень
+recruit_character = LET_Алунья
+recruit_character = LET_Буэнавентура_Дуррути
+recruit_character = LET_Бэнес_Айо
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

@@ -1,0 +1,11 @@
+
+state={
+	id=1105
+	name="STATE_1105"
+	provinces={
+		1509 
+	}
+	state_category = rural
+	manpower=1000
+	buildings_max_level_factor=1.000
+}

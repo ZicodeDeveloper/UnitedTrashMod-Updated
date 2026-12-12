@@ -1,0 +1,587 @@
+############################################################################################################
+#	Expert AI mod templates
+############################################################################################################
+
+### Starting templates
+
+marine_role_early = {
+	role = marine
+	upgrade_prio = { factor = 0 }
+
+	EARLY_MARINE_TEMPLATE = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# MILITARY FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/spec_ops = global.EAI_MAR_SPEC_OPS } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				marine = 9
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_MARINE_TEMPLATE_2 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# MILITARY FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/spec_ops = global.EAI_MAR_SPEC_OPS } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				marine = 12
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_MARINE_TEMPLATE_3 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# MILITARY FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/spec_ops = global.EAI_MAR_SPEC_OPS } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				marine = 6
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_MARINE_TEMPLATE_3B = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# MILITARY FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/spec_ops = global.EAI_MAR_SPEC_OPS } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 6
+			}
+
+			support = {
+				engineer = 1
+			}
+		}
+	}
+	EARLY_MARINE_TEMPLATE_4 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# MILITARY FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/spec_ops = global.EAI_MAR_SPEC_OPS } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 1
+
+		target_template = {
+
+			regiments = {
+				marine = 4
+			}
+		}
+	}
+}
+
+### Generic
+
+Generic_20w_marine_role = {
+	role = marine
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MARINE_ROLE value = 1 } }
+	}
+
+	### defense
+
+	GENERIC_MARINE_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 10
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_20_A_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 10
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+				anti_air = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	GENERIC_MARINE_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 7
+				artillery_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_20_B_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 8
+				artillery_brigade = 1
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### offense
+
+	GENERIC_MARINE_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 4
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_20_C_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 5
+				artillery_brigade = 3
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Generic_26w_marine_role = {
+	role = marine
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MARINE_ROLE value = 2 } }
+	}
+
+	### defense
+
+	GENERIC_MARINE_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 13
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_26_A_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 13
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	GENERIC_MARINE_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 9
+				artillery_brigade = 3
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_26_B_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 10
+				artillery_brigade = 2
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### offense
+
+	GENERIC_MARINE_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 6
+				artillery_brigade = 5
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_26_C_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 7
+				artillery_brigade = 4
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Generic_40w_marine_role = {
+	role = marine
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MARINE_ROLE value = 3 } }
+	}
+
+	### defense
+
+	GENERIC_MARINE_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 20
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_40_A_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 20
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### balanced
+
+	GENERIC_MARINE_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 14
+				artillery_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_40_B_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 14
+				artillery_brigade = 4
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	### offense
+	
+	GENERIC_MARINE_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 11
+				artillery_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}
+
+	GENERIC_MARINE_TEMPLATE_40_C_ANTIAIR = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MARINE_TEMPLATE value = 332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 2
+
+		target_template = {
+
+			regiments = {
+				marine = 11
+				artillery_brigade = 6
+				anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				anti_tank = 1
+				logistics_company = 1
+				field_hospital = 1
+			}
+		}
+
+	}	
+}

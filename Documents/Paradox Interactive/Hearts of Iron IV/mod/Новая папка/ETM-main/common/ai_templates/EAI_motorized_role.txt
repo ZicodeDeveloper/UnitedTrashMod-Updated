@@ -1,0 +1,1832 @@
+############################################################################################################
+#	Expert AI mod templates
+############################################################################################################
+
+### Starting templates
+
+motorized_role_early = {
+	role = motorized
+	upgrade_prio = { factor = 0 }
+
+	EVENT_MOTORIZED_TEMPLATE_1 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/attachment = global.EAI_MOT_ATTACHMENT } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 6
+				light_sp_artillery_brigade = 2
+			}
+		}
+	}
+	EVENT_MOTORIZED_TEMPLATE_2 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/attachment = global.EAI_MOT_ATTACHMENT } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 6
+			}
+		}
+	}
+	EVENT_MOTORIZED_TEMPLATE_3 = {
+		upgrade_prio = {
+			factor = 0.01
+
+			# FOCUS REQ.
+			modifier = { factor = 0 NOT = { check_variable = { EAI_FOCUS/LAND/attachment = global.EAI_MOT_ATTACHMENT } } }
+		}
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 6
+				medium_sp_artillery_brigade = 2
+			}
+		}
+	}
+}
+
+### Mobile Warfare
+
+Mobile_warfare_20w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 11 } }
+	}
+
+	### MSPART design A
+
+	MW_MOTORIZED_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_20_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	MW_MOTORIZED_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_20_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	MW_MOTORIZED_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_20_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Mobile_warfare_26w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 12 } }
+	}
+
+	### MSPART design A
+
+	MW_MOTORIZED_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_sp_artillery_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_26_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 9
+				medium_sp_artillery_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	MW_MOTORIZED_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				motorized_rocket_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_26_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				motorized_rocket_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	MW_MOTORIZED_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				light_sp_artillery_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_26_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 9
+				light_sp_artillery_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				anti_tank = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+		}
+
+	}
+}
+
+Mobile_warfare_40w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 13 } }
+	}
+
+	### MSPART design A
+
+	MW_MOTORIZED_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_40_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	MW_MOTORIZED_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_40_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	MW_MOTORIZED_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	MW_MOTORIZED_TEMPLATE_40_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 1332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+}
+
+### Superior Firepower
+
+Superior_firepower_20w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 21 } }
+	}
+
+	### MSPART design A
+
+	SF_MOTORIZED_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_20_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	SF_MOTORIZED_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_20_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	SF_MOTORIZED_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_20_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+}
+
+Superior_firepower_26w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 22 } }
+	}
+
+	### MSPART design A
+
+	SF_MOTORIZED_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_sp_artillery_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_26_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 9
+				medium_sp_artillery_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	SF_MOTORIZED_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				motorized_rocket_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_26_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				motorized_rocket_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	SF_MOTORIZED_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				light_sp_artillery_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_26_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 9
+				light_sp_artillery_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				artillery = 1
+				maintenance_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+}
+
+Superior_firepower_40w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 23 } }
+	}
+
+	### MSPART design A
+
+	SF_MOTORIZED_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_40_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	SF_MOTORIZED_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_40_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	SF_MOTORIZED_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	SF_MOTORIZED_TEMPLATE_40_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 2332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+### Grand Battleplan
+
+Grand_battleplan_20w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 31 } }
+	}
+
+	### MSPART design A
+
+	GB_MOTORIZED_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_20_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	GB_MOTORIZED_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_20_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	GB_MOTORIZED_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_20_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Grand_battleplan_26w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 32 } }
+	}
+
+	### MSPART design A
+
+	GB_MOTORIZED_TEMPLATE_26_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3211 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				medium_sp_artillery_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_26_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3212 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 9
+				medium_sp_artillery_brigade = 3
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	GB_MOTORIZED_TEMPLATE_26_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3221 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				motorized_rocket_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_26_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3222 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				motorized_rocket_brigade = 4
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	GB_MOTORIZED_TEMPLATE_26_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3231 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 9
+				light_sp_artillery_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_26_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3232 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 9
+				light_sp_artillery_brigade = 3
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Grand_battleplan_40w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 33 } }
+	}
+
+	### MSPART design A
+
+	GB_MOTORIZED_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_40_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	GB_MOTORIZED_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_40_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	GB_MOTORIZED_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+
+	GB_MOTORIZED_TEMPLATE_40_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 3332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				maintenance_company = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+			}
+		}
+
+	}
+}
+
+### Mass Assault
+
+Mass_assault_20w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 41 } }
+	}
+
+	### MSPART design A
+
+	MA_MOTORIZED_TEMPLATE_20_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4111 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_MOTORIZED_TEMPLATE_20_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4112 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				medium_sp_artillery_brigade = 2
+				medium_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	MA_MOTORIZED_TEMPLATE_20_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4121 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_MOTORIZED_TEMPLATE_20_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4122 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				motorized_rocket_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	MA_MOTORIZED_TEMPLATE_20_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4131 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_MOTORIZED_TEMPLATE_20_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4132 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 7
+				light_sp_artillery_brigade = 2
+				light_sp_anti_air_brigade = 1
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}
+
+Mass_assault_40w_motorized_role = {
+	role = motorized
+	upgrade_prio = {
+		base = 0
+
+		modifier = { add = 1 has_country_flag = { flag = EAI_MOTORIZED_ROLE value = 43 } }
+	}
+
+	### MSPART design A
+
+	MA_MOTORIZED_TEMPLATE_40_A = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4311 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_MOTORIZED_TEMPLATE_40_A_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4312 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				medium_sp_artillery_brigade = 4
+				medium_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### MOTART design B
+
+	MA_MOTORIZED_TEMPLATE_40_B = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4321 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_MOTORIZED_TEMPLATE_40_B_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4322 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 11
+				motorized_rocket_brigade = 6
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	### LSPART design C
+
+	MA_MOTORIZED_TEMPLATE_40_C = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4331 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				motorized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+
+	MA_MOTORIZED_TEMPLATE_40_C_MECH = {
+		upgrade_prio = { base = 0 modifier = { add = 10 has_country_flag = { flag = EAI_MOTORIZED_TEMPLATE value = 4332 } } }
+
+		# TEMPLATE
+		reinforce_prio = 5
+
+		target_template = {
+
+			regiments = {
+				mechanized = 13
+				light_sp_artillery_brigade = 4
+				light_sp_anti_air_brigade = 2
+			}
+
+			support = {
+				engineer = 1
+				signal_company = 1
+				logistics_company = 1
+				anti_tank = 1
+				maintenance_company = 1
+			}
+		}
+
+	}
+}

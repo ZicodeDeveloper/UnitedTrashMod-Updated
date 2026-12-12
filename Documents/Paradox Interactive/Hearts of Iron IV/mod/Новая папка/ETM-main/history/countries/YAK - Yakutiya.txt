@@ -1,0 +1,39 @@
+capital = 126
+
+#oob = "YAK_0002"
+
+set_research_slots = 3
+add_ideas = {
+}
+
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+}
+
+set_stability = 0.8
+set_war_support = 0.5
+
+
+set_politics = {
+	ruling_party = burjuism
+	elections_allowed = no
+}
+
+set_popularities = {
+	burjuism = 32
+	bidlo = 0
+	borshewism = 34
+	pahanism = 0
+	putinism = 32
+}
+
+recruit_character = YAK_Сардана_Авксентьева
+
+
+
+
+
+
+# ETM port: duplicate recruit_character AAA_PUSTYSHKA (already in AAZ-AAZ.txt) -- recruit_character = AAA_PUSTYSHKA

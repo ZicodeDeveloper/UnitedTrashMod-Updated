@@ -1,0 +1,21 @@
+state={
+	id=1195
+	name="STATE_1195" # Шильтвельт
+        manpower = 3000000
+	state_category = town # ETM port: missing in original file
+
+        history={
+		owner = GRG
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 5
+                        arms_factory = 4
+			air_base = 1
+			}
+				add_core_of = GRG
+}
+	provinces={
+		3513 3637 3650 
+	}
+
+}

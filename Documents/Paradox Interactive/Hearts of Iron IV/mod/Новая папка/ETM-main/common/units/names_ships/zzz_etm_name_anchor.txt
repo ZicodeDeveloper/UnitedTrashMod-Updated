@@ -1,0 +1,16 @@
+# ETM port anchor: this file must sort after every other names file.
+# The 1.20 names loader keeps the last processed country tag in a global and
+# finalizes it at the end of loading; if that tag is not a fully initialized
+# country the finalizer dereferences null data and the game crashes on startup.
+# Referencing a real, fully initialized country here makes the finalizer safe.
+ETM_NAME_ANCHOR = {
+	name = "ETM Name Anchor"
+	for_countries = { LET }
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+
+	prefix = ""
+	fallback_name = "Anchor %d"
+	unique = { "Anchor" }
+}

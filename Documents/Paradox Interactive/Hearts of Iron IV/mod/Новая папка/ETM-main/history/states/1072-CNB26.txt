@@ -1,0 +1,24 @@
+
+state={
+	id=1072
+	name="STATE_1072"
+
+	history={
+		owner = CNB
+		buildings = {
+			infrastructure = 2
+			arms_factory = 0
+
+		}
+		add_core_of = CNB
+		victory_points = {4559 1}
+
+	}
+
+	provinces={
+		4148 4413 4559 4712 
+	20802 20803 }
+	manpower=33850
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

@@ -1,0 +1,44 @@
+
+bitmapfonts = {
+	
+	bitmapfont = {
+		name = "Superivent"
+		path = "gfx/fonts/Superivent"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+	
+	bitmapfont = {
+		name = "interface"
+		path = "gfx/fonts/interface"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	# ETM port (1.20): fonts referenced by the interface but never defined.
+	bitmapfont = {
+		name = "Bomb_24"
+		path = "gfx/fonts/hoi_20bb"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Main_16_black"
+		path = "gfx/fonts/hoi_20bb"
+		color = 0xff000000
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+}
