@@ -5,4 +5,4 @@ I updated the mod from version 1.12.7 to 1.20.x using artificial intelligence—
 I don’t know the exact status, but I believe it’s abandoned.
 
 Official description:
-United Trash Mod is a modification for the game Hearts of Iron 4, based on many memes, jokes, jokes. The authors do not want to offend anyone, but, on the contrary, only carry entertainment content. The authors are also not responsible for any coincidence with reality, all these possible coincidences are just coincidences.
+United Trash Mod is a modification for the game Hearts of Iron 4(HOI), based on many memes, jokes, jokes. The authors do not want to offend anyone, but, on the contrary, only carry entertainment content. The authors are also not responsible for any coincidence with reality, all these possible coincidences are just coincidences.
